@@ -1,0 +1,26 @@
+lo               UNKNOWN        00:00:00:00:00:00 <LOOPBACK,UP,LOWER_UP> 
+eth0             UP             00:15:5d:bb:d0:71 <BROADCAST,MULTICAST,UP,LOWER_UP> 
+eth0
+lo
+eth0 inet 172.18.122.86/20 brd 172.18.127.255
+eth0             UP             172.18.122.86/20 192.0.2.10/32 
+eth0             UP             172.18.122.86/20 
+default via 172.18.112.1 dev eth0 proto kernel onlink 
+172.18.112.0/20 dev eth0 proto kernel scope link src 172.18.122.86 
+192.168.6.114 via 172.18.112.1 dev eth0 src 172.18.122.86 uid 0 
+172.18.112.1 lladdr 00:15:5d:51:be:5d REACHABLE 
+Global: 172.18.112.1
+tcp 0.0.0.0:22 tcp 127.0.0.1:445 tcp 127.0.0.53%lo:53 tcp 127.0.0.54:53 tcp [::1]:445 tcp [::]:22 udp 127.0.0.1:323 udp 127.0.0.53%lo:53 udp 127.0.0.54:53 udp [::1]:323
+2 packets transmitted, 0 received, 100% packet loss, time 1027ms
+
+ARPING 172.18.112.1 from 172.18.122.86 eth0
+Unicast reply from 172.18.112.1 [00:15:5D:51:BE:5D]  0.712ms
+Unicast reply from 172.18.112.1 [00:15:5D:51:BE:5D]  0.726ms
+Sent 2 probes (1 broadcast(s))
+Received 2 response(s)
+example.com: 172.66.147.243                                 -- link: eth0
+             104.20.23.154                                  -- link: eth0
+
+-- Information acquired via protocol DNS in 2.0ms.
+vitya
+127.0.0.1 41726 127.0.0.1 22

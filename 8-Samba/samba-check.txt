@@ -1,0 +1,30 @@
+Version 4.23.6-Ubuntu-4.23.6+dfsg-1ubuntu2.8
+Load smb config files from /etc/samba/smb.conf
+Loaded services file OK.
+Weak crypto is allowed by GnuTLS (e.g. NTLM as a compatibility fallback)
+
+Server role: ROLE_STANDALONE
+
+active
+tcp   LISTEN 0      50         127.0.0.1:445       0.0.0.0:*    users:(("smbd",pid=9012,fd=28))                        
+tcp   LISTEN 0      50             [::1]:445          [::]:*    users:(("smbd",pid=9012,fd=29))                        
+labteacher: labteacher teachers labedit
+labstudent: labstudent students
+labother: labother
+guest       public   read    OK
+guest       public   write   NT_STATUS_ACCESS_DENIED opening remote file \check-tmp.EGx69xFaZ5.txt
+labteacher  private  write   OK
+labteacher  private  read    OK
+labother    private  list    tree connect failed: NT_STATUS_ACCESS_DENIED
+labteacher  private  delete  OK
+labteacher  team     write   OK
+labteacher  team     read    OK
+labother    team     list    tree connect failed: NT_STATUS_ACCESS_DENIED
+labteacher  team     delete  OK
+labteacher  school   write   OK
+labteacher  school   read    OK
+labstudent  school   read    OK
+labstudent  school   write   NT_STATUS_ACCESS_DENIED opening remote file \check-tmp.EGx69xFaZ5.txt
+labother    school   list    tree connect failed: NT_STATUS_ACCESS_DENIED
+labteacher  school   delete  OK
+All checks passed
